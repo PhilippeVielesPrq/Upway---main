@@ -1,0 +1,14 @@
+{
+  "endpoints": {
+    "oauthBaseProd": "https://oauth.qonto.com"
+  },
+  "oauth": {
+    "clientIdPublic": "c039ee9f-2552-4a2c-b481-f37624e3b45b",
+    "redirectUri": "https://7774990-sb1.app.netsuite.com/app/site/hosting/scriptlet.nl?script=1910&deploy=1",
+    "scope": "offline_access request_transfers.write"
+  },
+  "storage": {
+    "authRecType": "customrecord_qonto_oauth",
+    "authRecName": "QONTO_PROD"
+  }
+}

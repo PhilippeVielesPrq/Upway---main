@@ -1,0 +1,16 @@
+{
+  "endpoints": {
+    "oauthBaseSandbox": "https://oauth-sandbox.staging.qonto.co",
+    "baseSandbox": "https://thirdparty-sandbox.staging.qonto.co"
+  },
+  "oauth": {
+    "clientIdPublic": "c039ee9f-2552-4a2c-b481-f37624e3b45b",
+    "redirectUri": "https://7774990-sb1.app.netsuite.com/app/site/hosting/scriptlet.nl?script=1910&deploy=1",
+    "scope": "offline_access request_transfers.write",
+    "x_qonto_staging_token" : "jbGALHXwYQ1SBtdgfZwzYGt6eybGtdehzKhJiedobpo="
+  },
+  "storage": {
+    "authRecType": "customrecord_qonto_oauth",
+    "authRecName": "QONTO_SANDBOX"
+  }
+}
